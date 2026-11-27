@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.6.0",
   "actualizado": "2026-11-26",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
@@ -73,6 +73,22 @@
       "nombre": "Movilidad Docente – Altas, Bajas y Cambios de Situación de Revista",
       "referencia": "Decreto Acuerdo Nº 533/2021",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_533_2021_movilidad_docente.json",
+      "activo": true
+    },
+    {
+      "id": "nomenclador_centros_educativos",
+      "dominio": "general",
+      "nombre": "Nomenclador de cargos docentes de Centros Educativos",
+      "referencia": "Decreto ECyT Nº 2453/2019 – Unidad Institucional – Modificación del Nomenclador Decreto Acuerdo Nº 2431/2016",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/SIDCA_NOMENCLADOR_CENTROS_EDUCATIVOS.json",
+      "activo": true
+    },
+    {
+      "id": "nomenclador_jardines_maternales",
+      "dominio": "general",
+      "nombre": "Nomenclador de cargos docentes de Jardines Maternales",
+      "referencia": "Decreto ECyT Nº 1480/2019 – Jardines Maternales Pasitos Cuidados I y II – Incorporación de cargos al Decreto Acuerdo Nº 2431/2016",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_1480_2019_jardines_maternales.json",
       "activo": true
     }
   ]
