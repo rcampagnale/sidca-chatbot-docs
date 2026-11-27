@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "actualizado": "2026-11-27",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
@@ -98,6 +98,14 @@
       "referencia": "Ley Nacional Nº 26.058 – Educación Técnico Profesional y Formación Profesional",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/ley_26058_educacion_tecnico_profesional.json",
       "activo": true
+    },
+    {
+      "id": "ley_26206_educacion_nacional",
+      "dominio": "general",
+      "nombre": "Ley de Educación Nacional",
+      "referencia": "Ley Nacional Nº 26.206 – Ley de Educación Nacional y sus modificaciones",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/ley_26206_educacion_nacional.json",
+      "activo": false
     }
   ]
 }
