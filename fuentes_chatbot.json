@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "actualizado": "2026-11-26",
+  "version": "1.7.0",
+  "actualizado": "2026-11-27",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
     {
@@ -89,6 +89,14 @@
       "nombre": "Nomenclador de cargos docentes de Jardines Maternales",
       "referencia": "Decreto ECyT Nº 1480/2019 – Jardines Maternales Pasitos Cuidados I y II – Incorporación de cargos al Decreto Acuerdo Nº 2431/2016",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_1480_2019_jardines_maternales.json",
+      "activo": true
+    },
+    {
+      "id": "ley_26058_educacion_tecnico_profesional",
+      "dominio": "general",
+      "nombre": "Ley Nacional de Educación Técnico Profesional",
+      "referencia": "Ley Nacional Nº 26.058 – Educación Técnico Profesional y Formación Profesional",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/ley_26058_educacion_tecnico_profesional.json",
       "activo": true
     }
   ]
