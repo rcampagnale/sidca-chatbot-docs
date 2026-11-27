@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "actualizado": "2026-11-26",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
@@ -50,6 +50,22 @@
       "referencia": "Decreto Acuerdo Nº 2431/2016 – Anexo Único – Modificación de puntajes del Decreto Acuerdo Nº 1550/95",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/SIDCA_NOMENCLADOR_DOCENTE.json",
       "activo": true
+    },
+    {
+      "id": "sumarios_decreto_413_2000",
+      "dominio": "sumarios",
+      "nombre": "Reglamento de Sumarios para el Personal Docente",
+      "referencia": "Decreto C.E. Nº 413/2000",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_413_2000_sumarios_docentes.json",
+      "activo": false
+    },
+    {
+      "id": "sumarios_decreto_641_2002",
+      "dominio": "sumarios",
+      "nombre": "Ampliación del Reglamento de Sumarios Docentes",
+      "referencia": "Decreto E. Nº 641/2002 – Incorporación de los artículos 83 a 87",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_641_2002_sumarios_docentes.json",
+      "activo": false
     }
   ]
 }
