@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "actualizado": "2026-11-27",
+  "version": "1.10.0",
+  "actualizado": "2026-11-28",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
     {
@@ -122,6 +122,14 @@
       "referencia": "Decreto-Ley Nº 3387/1978 – Decreto ECyT Nº 448/2009 – Disposición DPEPGeP Nº 871/2007",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_ley_3387_educacion_privada.json",
       "activo": false
+    },
+    {
+      "id": "licencias_generales_decreto_1875_1994_modificado_153_2019",
+      "dominio": "licencias",
+      "nombre": "Régimen general de licencias de la Administración Pública Provincial – nacimiento y guarda adoptiva (extracto)",
+      "referencia": "Decreto Acuerdo Nº 1875/1994 – artículos 36 y 57 modificados por Decreto Acuerdo Nº 153/2019",
+      "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_153_2019_licencia_paternidad.json",
+      "activo": true
     }
   ]
 }
