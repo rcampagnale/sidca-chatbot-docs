@@ -56,6 +56,53 @@
       "Decreto 1875/1994",
       "Decreto 153/2019"
     ],
-    "fuente_goce_haberes": "https://web.catamarca.edu.ar/sitio/images/documentos/normativas/decreto_1875.pdf"
+    "fuente_goce_haberes": "https://web.catamarca.edu.ar/sitio/images/documentos/normativas/decreto_1875.pdf",
+    "datos_estructurados": {
+      "tipo_licencia": "paternidad",
+      "ambito": "administracion_publica_provincial",
+      "articulo": "57",
+      "norma": "1875/1994",
+      "norma_modificatoria": "153/2019",
+      "articulo_modificatorio": "2",
+      "plazo_ordinario": {
+        "dias": 10,
+        "unidad": "habiles"
+      },
+      "nacimiento_prematuro": {
+        "dias": 15,
+        "unidad": "habiles"
+      },
+      "nacimiento_multiple": {
+        "dias": 15,
+        "unidad": "habiles"
+      },
+      "nacimiento_debil_congenito": {
+        "dias": 15,
+        "unidad": "habiles"
+      },
+      "defuncion_fetal": null,
+      "goce_haberes": true,
+      "documentacion": [
+        "Certificado de nacimiento",
+        "Documento oficial probatorio"
+      ],
+      "aplicabilidad_docente": {
+        "confirmacion_institucional": true,
+        "respaldo_normativo_especifico": "pendiente"
+      }
+    },
+    "discrepancia_documental": {
+      "articulo_modificado": "57",
+      "encabezado_publicado": "56",
+      "descripcion": "El artículo 2 del Decreto 153/2019 dispone expresamente la modificación del artículo 57, aunque el texto sustitutivo aparece encabezado como artículo 56."
+    },
+    "referencia_goce_haberes": {
+      "norma": "1875/1994",
+      "articulo": "56",
+      "funcion": "Fundamento general del goce de haberes según la síntesis documental existente; no constituye la disposición de paternidad.",
+      "texto_integro_incorporado": false,
+      "fuente_url": "https://web.catamarca.edu.ar/sitio/images/documentos/normativas/decreto_1875.pdf"
+    },
+    "nota_institucional": "SIDCA confirma el criterio de aplicación docente de la licencia por paternidad. El respaldo normativo específico permanece pendiente de incorporación; no constituye acreditación jurídica independiente."
   }
 ]
