@@ -246,7 +246,7 @@
     "seccion": "Título I – DISPOSICIONES GENERALES",
     "capitulo": "Capítulo I – PRINCIPIOS, DERECHOS Y GARANTÍAS",
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 9°.- El Estado garantiza el financiamiento del Sistema Educativo\nNacional conforme a las previsiones de la presente ley. Cumplidas las metas de\nfinanciamiento establecidas en la Ley N° 26.075, el presupuesto consolidado del\nEstado Nacional, las Provincias y la Ciudad Autónoma de Buenos Aires destinado\nexclusivamente a educación, no será inferior al seis por ciento (6 %) del Producto\nInterno Bruto (PIB).",
+    "contenido": "ARTICULO 9º — (Artículo derogado a partir del Ejercicio Fiscal 2026 por art. 30 inc. a) de la Ley Nº 27.798 B.O. 2/1/2026.)",
     "paginas_pdf": [
       1
     ],
@@ -258,7 +258,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo derogado. No citar como texto vigente.",
+    "estado_vigencia": "Artículo derogado a partir del ejercicio fiscal 2026 por Ley 27.798, art. 30 inc. a). El texto histórico se conserva únicamente en texto_historico; no citar como vigente.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -272,9 +272,9 @@
       "norma": "Ley 27.798, art. 30 inc. a), B.O. 02/01/2026",
       "resumen_no_literal": "Derogado a partir del ejercicio fiscal 2026. No aplicar el porcentaje del texto histórico como obligación vigente de este artículo.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce la nota oficial de derogación. No presentar el contenido de texto_historico como vigente ni aplicar el porcentaje allí reproducido.",
     "titulo_articulo": "Artículo 9"
   },
   {
@@ -465,7 +465,7 @@
     "seccion": "Título II – EL SISTEMA EDUCATIVO NACIONAL",
     "capitulo": "Capítulo I – DISPOSICIONES GENERALES",
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 16.- La obligatoriedad escolar en todo el país se extiende desde la\nedad de cinco (5) años hasta la finalización del nivel de la Educación Secundaria.\nEl Ministerio de Educación, Ciencia y Tecnología y las autoridades jurisdiccionales\ncompetentes asegurarán el cumplimiento de la obligatoriedad escolar a través de\nalternativas institucionales, pedagógicas y de promoción de derechos, que se\najusten a los requerimientos locales y comunitarios, urbanos y rurales, mediante\nacciones que permitan alcanzar resultados de calidad equivalente en todo el país\ny en todas las situaciones sociales.",
+    "contenido": "ARTICULO 16. — La obligatoriedad escolar en todo el país se extiende desde la edad de cuatro (4) años hasta la finalización del nivel de la educación secundaria.\nEl Ministerio de Educación y las autoridades jurisdiccionales competentes asegurarán el cumplimiento de la obligatoriedad escolar a través de alternativas institucionales, pedagógicas y de promoción de derechos, que se ajusten a los requerimientos locales y comunitarios, urbanos y rurales, mediante acciones que permitan alcanzar resultados de calidad equivalente en todo el país y en todas las situaciones sociales.\n(Artículo sustituido por art. 2° de la Ley N° 27.045 B.O. 07/01/2015)",
     "paginas_pdf": [
       3
     ],
@@ -477,7 +477,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo sustituido. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 2. El texto original se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -491,9 +491,9 @@
       "norma": "Ley 27.045, art. 2, B.O. 07/01/2015",
       "resumen_no_literal": "La escolaridad obligatoria comienza a los cuatro años y se extiende hasta finalizar la secundaria.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
     "titulo_articulo": "Artículo 16"
   },
   {
@@ -534,7 +534,7 @@
     "seccion": "Título II – EL SISTEMA EDUCATIVO NACIONAL",
     "capitulo": "Capítulo II – EDUCACIÓN INICIAL",
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 18.- La Educación Inicial constituye una unidad pedagógica y\ncomprende a los/as niños/as desde los cuarenta y cinco (45) días hasta los cinco\n(5) años de edad inclusive, siendo obligatorio el último año.",
+    "contenido": "ARTICULO 18. — La educación inicial constituye una unidad pedagógica y comprende a los/as niños/as desde los cuarenta y cinco (45) días hasta los cinco (5) años de edad inclusive, siendo obligatorios los dos (2) últimos años.\n(Artículo sustituido por art. 3° de la Ley N° 27.045 B.O. 07/01/2015)",
     "paginas_pdf": [
       4
     ],
@@ -546,7 +546,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo sustituido. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 3. El texto original se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -560,9 +560,9 @@
       "norma": "Ley 27.045, art. 3, B.O. 07/01/2015",
       "resumen_no_literal": "La educación inicial comprende desde 45 días hasta cinco años inclusive; los dos últimos años son obligatorios.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
     "titulo_articulo": "Artículo 18"
   },
   {
@@ -572,7 +572,7 @@
     "seccion": "Título II – EL SISTEMA EDUCATIVO NACIONAL",
     "capitulo": "Capítulo II – EDUCACIÓN INICIAL",
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 19.- El Estado Nacional, las Provincias y la Ciudad Autónoma de\nBuenos Aires tienen la obligación de universalizar los servicios educativos para\nlos/as niños/as de cuatro (4) años de edad.",
+    "contenido": "ARTICULO 19. — El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires tienen la obligación de universalizar los servicios educativos para los/as niños/as de tres (3) años de edad, priorizando la atención educativa de los sectores menos favorecidos de la población.\n(Artículo sustituido por art. 4° de la Ley N° 27.045 B.O. 07/01/2015)",
     "paginas_pdf": [
       4
     ],
@@ -584,7 +584,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo sustituido. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 4. El texto original se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -598,9 +598,9 @@
       "norma": "Ley 27.045, art. 4, B.O. 07/01/2015",
       "resumen_no_literal": "Universalización de los servicios para niños de tres años, con prioridad para sectores menos favorecidos.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
     "titulo_articulo": "Artículo 19"
   },
   {
@@ -2767,7 +2767,7 @@
     "seccion": "Título VI – LA CALIDAD DE LA EDUCACIÓN",
     "capitulo": "Capítulo II – DISPOSICIONES ESPECÍFICAS",
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 92.- Formarán parte de los contenidos curriculares comunes a todas\nlas jurisdicciones:\na) El fortalecimiento de la perspectiva regional latinoamericana, particularmente de\nla región del MERCOSUR, en el marco de la construcción de una identidad\nnacional abierta, respetuosa de la diversidad.\nb) La causa de la recuperación de nuestras Islas Malvinas, Georgias del Sur y\nSandwich del Sur, de acuerdo con lo prescripto en la Disposición Transitoria\nPrimera de la Constitución Nacional.\nc) El ejercicio y construcción de la memoria colectiva sobre los procesos históricos\ny políticos que quebraron el orden constitucional y terminaron instaurando el\nterrorismo de Estado, con el objeto de generar en los/as alumnos/as reflexiones y\nsentimientos democráticos y de defensa del Estado de Derecho y la plena vigencia\nde los Derechos Humanos, en concordancia con lo dispuesto por la Ley N°\n25.633.\nd) El conocimiento de los derechos de los/as niños/as y adolescentes establecidos\nen la Convención sobre los Derechos del Niño y en la Ley N° 26.061.\ne) El conocimiento de la diversidad cultural de los pueblos indígenas y sus\nderechos, en concordancia con el artículo 54 de la presente ley.\nf) Los contenidos y enfoques que contribuyan a generar relaciones basadas en la\nigualdad, la solidaridad y el respeto entre los sexos, en concordancia con la\nConvención sobre la Eliminación de Todas las Formas de Discriminación contra la\nMujer, con rango constitucional, y las leyes Nº 24.632 y Nº 26.171.",
+    "contenido": "ARTICULO 92. — Formarán parte de los contenidos curriculares comunes a todas las jurisdicciones:\na) El fortalecimiento de la perspectiva regional latinoamericana, particularmente de la región del MERCOSUR, en el marco de la construcción de una identidad nacional abierta, respetuosa de la diversidad.\nb) La causa de la recuperación de nuestras Islas Malvinas, Georgias del Sur y Sandwich del Sur, de acuerdo con lo prescripto en la Disposición Transitoria Primera de la Constitución Nacional.\nc) El ejercicio y construcción de la memoria colectiva sobre los procesos históricos y políticos que quebraron el orden constitucional y terminaron instaurando el terrorismo de Estado, con el objeto de generar en los/as alumnos/as reflexiones y sentimientos democráticos y de defensa del Estado de Derecho y la plena vigencia de los Derechos Humanos, en concordancia con lo dispuesto por la Ley Nº 25.633.\nd) El conocimiento de los derechos de los/as niños/as y adolescentes establecidos en la Convención sobre los Derechos del Niño y en la Ley Nº 26.061.\ne) El conocimiento de la diversidad cultural de los pueblos indígenas y sus derechos, en concordancia con el artículo 54 de la presente ley.\nf) Los contenidos y enfoques que contribuyan a generar relaciones basadas en la igualdad, la solidaridad y el respeto entre los sexos, en concordancia con la Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer, con rango constitucional, y las Leyes Nº 24.632 y Nº 26.171.\ng) La toma de conciencia de la importancia del ambiente, la biodiversidad y los recursos naturales, su respeto, conservación, preservación y prevención de los daños, en concordancia con el artículo 41 de la Constitución Nacional, ley 25.675 y leyes especiales en la materia y convenios internacionales sobre el ambiente. (Inciso incorporado por art. 25 de la Ley Nº 27.621 B.O. 3/6/2021)",
     "paginas_pdf": [
       19
     ],
@@ -2779,7 +2779,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo ampliado. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado con el inciso g) incorporado por Ley 27.621, art. 25. El texto anterior se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -2793,9 +2793,9 @@
       "norma": "Ley 27.621, art. 25, B.O. 03/06/2021",
       "resumen_no_literal": "Se agrega inciso g) sobre conciencia ambiental, biodiversidad, recursos naturales, conservación y prevención de daños.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido incluye el inciso g) vigente y su nota oficial de incorporación. No omitir este inciso al reproducir el artículo.",
     "titulo_articulo": "Artículo 92"
   },
   {
@@ -3277,7 +3277,7 @@
     "seccion": "Título VIII – EDUCACION A DISTANCIA",
     "capitulo": null,
     "tipo": "articulo",
-    "contenido": "ARTICULO 109.- Los estudios a distancia como alternativa para jóvenes y adultos\nsólo pueden impartirse a partir de los dieciocho (18) años de edad. Para la\nmodalidad rural y conforme a las decisiones jurisdiccionales, los estudios a\ndistancia podrán ser implementados a partir del Ciclo Orientado del Nivel\nSecundario.",
+    "contenido": "ARTICULO 109. — Los estudios a distancia como alternativa para jóvenes y adultos sólo pueden impartirse a partir de los dieciocho (18) años de edad. Para la modalidad rural y conforme a las decisiones jurisdiccionales, podrán ser implementados a partir del Ciclo Orientado del Nivel Secundario.\nExcepcionalmente, previa declaración fundada del Ministerio de Educación en acuerdo con el Consejo Federal de Educación, o con la jurisdicción según corresponda, cuando la escolaridad presencial - total o parcial - sea inviable, y únicamente en caso de epidemias, pandemias, catástrofes o razones de fuerza mayor que impidan la concurrencia a los establecimientos educativos, sólo en esos casos será permitido transitoriamente el desarrollo de trayectorias educativas a distancia para los niveles y las modalidades de la educación obligatoria para menores de dieciocho (18) años de edad.\nEn tal excepcionalidad deberán adoptarse disposiciones para la reorganización: pedagógica - de acuerdo a los Núcleos de Aprendizaje Prioritarios- e institucional, del régimen académico y de la capacitación docente. Del mismo modo deberá atenderse la provisión de recursos tecnológicos y conectividad que promuevan la igualdad educativa con condiciones de calidad según lo establecen los artículos 80 y 84 de la presente ley; y la adopción de las condiciones de salud y seguridad en el trabajo que se requieran conforme lo establezcan las negociaciones colectivas correspondientes.\n(Artículo sustituido por art. 1º de la Ley Nº 27.550 B.O. 30/6/2020)",
     "paginas_pdf": [
       21
     ],
@@ -3289,7 +3289,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo sustituido. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.550, art. 1. El texto original se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -3302,9 +3302,9 @@
       "norma": "Ley 27.550, art. 1, B.O. 30/06/2020",
       "resumen_no_literal": "Mantiene el régimen general de educación a distancia y la excepción rural; admite excepcionalmente educación obligatoria a distancia para menores de 18 años cuando la presencialidad sea inviable por epidemia, pandemia, catástrofe o fuerza mayor, previa declaración fundada y con medidas pedagógicas, tecnológicas y laborales.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado y todas las condiciones de la excepción. No citar texto_historico como vigente ni omitir condiciones.",
     "titulo_articulo": "Artículo 109"
   },
   {
@@ -3814,6 +3814,12 @@
       "Título X – GOBIERNO Y ADMINISTRACIÓN",
       "Capítulo VI – DERECHOS Y DEBERES DE LOS/AS ALUMNOS/AS"
     ],
+    "correccion_editorial": {
+      "tipo": "fe de erratas",
+      "detalle": "La fuente oficial incluye una fe de erratas para el artículo 126, tercer inciso: donde dice e), debe decir c). El contenido de este registro ya conserva el inciso c).",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/ley-26206-123542/actualizacion",
+      "fecha_consulta": "2026-11-29"
+    },
     "titulo_articulo": "Artículo 126"
   },
   {
@@ -4292,7 +4298,7 @@
     "seccion": "Título XII – DISPOSICIONES TRANSITORIAS Y COMPLEMENTARIAS",
     "capitulo": null,
     "tipo": "articulo",
-    "contenido": "ARTÍCULO 143.- El Estado Nacional, las Provincias y la Ciudad Autónoma de\nBuenos Aires deberán garantizar a las personas migrantes sin Documento\nNacional de Identidad (DNI), el acceso y las condiciones para la permanencia y el\negreso de todos los niveles del sistema educativo, mediante la presentación de\ndocumentos emanados de su país de origen, conforme a lo establecido por el\nartículo 7º de la Ley N° 25.871.",
+    "contenido": "ARTICULO 143. — El ESTADO NACIONAL, las Provincias y la CIUDAD AUTÓNOMA DE BUENOS AIRES deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (D.N.I.), el acceso y las condiciones para la permanencia en los niveles inicial, primario y secundario del sistema educativo, mediante la presentación de documentos emanados de su país de origen, conforme lo establecido por el artículo 7° de la Ley de Migraciones N° 25.871 y sus modificaciones.\n(Artículo sustituido por art. 36 del Decreto Nº 366/2025 B.O. 29/5/2025. Vigencia: a partir del día de su publicación en el BOLETÍN OFICIAL.)",
     "paginas_pdf": [
       30
     ],
@@ -4304,7 +4310,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto del PDF histórico: artículo sustituido. No citar como texto vigente.",
+    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Decreto 366/2025, art. 36. El texto original se conserva en texto_historico.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -4317,9 +4323,9 @@
       "norma": "Decreto 366/2025, art. 36, B.O. 29/05/2025",
       "resumen_no_literal": "El texto oficial actualizado circunscribe la garantía de acceso y permanencia de migrantes sin DNI a los niveles inicial, primario y secundario. Verificar aplicación y otras normas pertinentes.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-27"
+      "fecha_consulta": "2026-11-29"
     },
-    "instruccion_chatbot": "Priorizar la actualización y consultar la fuente oficial para citar literalmente; el campo contenido conserva el texto histórico.",
+    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado conforme al Decreto 366/2025. No citar texto_historico como vigente.",
     "titulo_articulo": "Artículo 143"
   },
   {

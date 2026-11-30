@@ -19,7 +19,15 @@
       "Decreto 641",
       "Decreto 413",
       "visto"
-    ]
+    ],
+    "id": "DEC641-VISTO",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Considerandos",
@@ -41,7 +49,15 @@
       "Decreto 641",
       "Decreto 413",
       "considerandos"
-    ]
+    ],
+    "id": "DEC641-CONSIDERANDOS",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 1",
@@ -65,7 +81,15 @@
       "incorporación normativa"
     ],
     "pagina_pdf_inicio": 3,
-    "pagina_pdf_fin": 3
+    "pagina_pdf_fin": 3,
+    "id": "DEC641-DECRETO-ART-001",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 1,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 83",
@@ -99,7 +123,19 @@
     "norma_modificada": "Decreto C.E. N° 413/2000",
     "pagina_pdf_inicio": 3,
     "pagina_pdf_fin": 4,
-    "estado_verificacion": "Texto del Decreto 641/2002; cotejar con referencia posterior al Decreto 809/2002 antes de determinar texto vigente."
+    "estado_verificacion": "Texto cotejado con publicación oficial del Decreto E. 641/2002. Es la versión histórica de incorporación; la compilación oficial del Digesto atribuye texto posterior de estos artículos al Decreto E. 809/2002.",
+    "id": "DEC641-INC-ART-083",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 83,
+    "estado_vigencia": "Texto histórico según publicación del Decreto E. 641/2002. El Digesto atribuye la redacción consolidada posterior de los artículos 83–87 al Decreto E. 809/2002; no tratar esta versión como texto vigente.",
+    "referencias_normativas_cruzadas": [
+      "Decreto C.E. 413/2000",
+      "Decreto E. 809/2002 (redacción consolidada atribuida por el Digesto)"
+    ],
+    "estado_documental": "Versión histórica del acto incorporante, no habilitar como disposición vigente sin cotejo de la norma posterior."
   },
   {
     "articulo": "Decreto Artículo 2",
@@ -123,7 +159,15 @@
       "incorporación normativa"
     ],
     "pagina_pdf_inicio": 4,
-    "pagina_pdf_fin": 4
+    "pagina_pdf_fin": 4,
+    "id": "DEC641-DECRETO-ART-002",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 2,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 84",
@@ -152,7 +196,19 @@
     "norma_modificada": "Decreto C.E. N° 413/2000",
     "pagina_pdf_inicio": 4,
     "pagina_pdf_fin": 5,
-    "estado_verificacion": "Texto del Decreto 641/2002; cotejar con referencia posterior al Decreto 809/2002 antes de determinar texto vigente."
+    "estado_verificacion": "Texto cotejado con publicación oficial del Decreto E. 641/2002. Es la versión histórica de incorporación; la compilación oficial del Digesto atribuye texto posterior de estos artículos al Decreto E. 809/2002.",
+    "id": "DEC641-INC-ART-084",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 84,
+    "estado_vigencia": "Texto histórico según publicación del Decreto E. 641/2002. El Digesto atribuye la redacción consolidada posterior de los artículos 83–87 al Decreto E. 809/2002; no tratar esta versión como texto vigente.",
+    "referencias_normativas_cruzadas": [
+      "Decreto C.E. 413/2000",
+      "Decreto E. 809/2002 (redacción consolidada atribuida por el Digesto)"
+    ],
+    "estado_documental": "Versión histórica del acto incorporante, no habilitar como disposición vigente sin cotejo de la norma posterior."
   },
   {
     "articulo": "Anexo Artículo 85",
@@ -181,7 +237,19 @@
     "norma_modificada": "Decreto C.E. N° 413/2000",
     "pagina_pdf_inicio": 5,
     "pagina_pdf_fin": 5,
-    "estado_verificacion": "Texto del Decreto 641/2002; cotejar con referencia posterior al Decreto 809/2002 antes de determinar texto vigente."
+    "estado_verificacion": "Texto cotejado con publicación oficial del Decreto E. 641/2002. Es la versión histórica de incorporación; la compilación oficial del Digesto atribuye texto posterior de estos artículos al Decreto E. 809/2002.",
+    "id": "DEC641-INC-ART-085",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 85,
+    "estado_vigencia": "Texto histórico según publicación del Decreto E. 641/2002. El Digesto atribuye la redacción consolidada posterior de los artículos 83–87 al Decreto E. 809/2002; no tratar esta versión como texto vigente.",
+    "referencias_normativas_cruzadas": [
+      "Decreto C.E. 413/2000",
+      "Decreto E. 809/2002 (redacción consolidada atribuida por el Digesto)"
+    ],
+    "estado_documental": "Versión histórica del acto incorporante, no habilitar como disposición vigente sin cotejo de la norma posterior."
   },
   {
     "articulo": "Anexo Artículo 86",
@@ -209,7 +277,19 @@
     "norma_modificada": "Decreto C.E. N° 413/2000",
     "pagina_pdf_inicio": 5,
     "pagina_pdf_fin": 5,
-    "estado_verificacion": "Texto del Decreto 641/2002; cotejar con referencia posterior al Decreto 809/2002 antes de determinar texto vigente."
+    "estado_verificacion": "Texto cotejado con publicación oficial del Decreto E. 641/2002. Es la versión histórica de incorporación; la compilación oficial del Digesto atribuye texto posterior de estos artículos al Decreto E. 809/2002.",
+    "id": "DEC641-INC-ART-086",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 86,
+    "estado_vigencia": "Texto histórico según publicación del Decreto E. 641/2002. El Digesto atribuye la redacción consolidada posterior de los artículos 83–87 al Decreto E. 809/2002; no tratar esta versión como texto vigente.",
+    "referencias_normativas_cruzadas": [
+      "Decreto C.E. 413/2000",
+      "Decreto E. 809/2002 (redacción consolidada atribuida por el Digesto)"
+    ],
+    "estado_documental": "Versión histórica del acto incorporante, no habilitar como disposición vigente sin cotejo de la norma posterior."
   },
   {
     "articulo": "Anexo Artículo 87",
@@ -235,7 +315,19 @@
     "norma_modificada": "Decreto C.E. N° 413/2000",
     "pagina_pdf_inicio": 5,
     "pagina_pdf_fin": 5,
-    "estado_verificacion": "Texto del Decreto 641/2002; cotejar con referencia posterior al Decreto 809/2002 antes de determinar texto vigente."
+    "estado_verificacion": "Texto cotejado con publicación oficial del Decreto E. 641/2002. Es la versión histórica de incorporación; la compilación oficial del Digesto atribuye texto posterior de estos artículos al Decreto E. 809/2002.",
+    "id": "DEC641-INC-ART-087",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 87,
+    "estado_vigencia": "Texto histórico según publicación del Decreto E. 641/2002. El Digesto atribuye la redacción consolidada posterior de los artículos 83–87 al Decreto E. 809/2002; no tratar esta versión como texto vigente.",
+    "referencias_normativas_cruzadas": [
+      "Decreto C.E. 413/2000",
+      "Decreto E. 809/2002 (redacción consolidada atribuida por el Digesto)"
+    ],
+    "estado_documental": "Versión histórica del acto incorporante, no habilitar como disposición vigente sin cotejo de la norma posterior."
   },
   {
     "articulo": "Decreto Artículo 3",
@@ -258,7 +350,15 @@
       "Decreto 413"
     ],
     "pagina_pdf_inicio": 5,
-    "pagina_pdf_fin": 5
+    "pagina_pdf_fin": 5,
+    "id": "DEC641-DECRETO-ART-003",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 3,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 4",
@@ -281,7 +381,15 @@
       "Decreto 413"
     ],
     "pagina_pdf_inicio": 5,
-    "pagina_pdf_fin": 5
+    "pagina_pdf_fin": 5,
+    "id": "DEC641-DECRETO-ART-004",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 4,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Firmantes",
@@ -302,12 +410,20 @@
       "Catamarca",
       "Decreto 641",
       "Decreto 413"
-    ]
+    ],
+    "id": "DEC641-FIRMANTES",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Nota de cotejo documental",
     "titulo_articulo": "Advertencia de versiones",
-    "contenido": "El Decreto 641/2002 incorpora los artículos 83 a 87. La compilación del Decreto 413/2000 aportada atribuye dichos artículos al Decreto 809/2002 (B.O. 25/10/2002) y presenta diferencias, particularmente en el artículo 84 (48 horas en el 641). No afirmar vigencia o prevalencia sin cotejar el Decreto 809 y modificaciones posteriores. Esta nota es editorial y no forma parte del decreto.",
+    "contenido": "El Decreto E. 641/2002 (publicación oficial de 06.AGO.2002) incorpora los artículos 83 a 87 al Reglamento aprobado por Decreto C.E. 413/2000. La compilación oficial del Digesto atribuye los artículos 83–87 a la incorporación por Decreto E. 809/2002 (B.O. 25/10/2002); su artículo 84 consolidado omite el plazo de 48 horas que sí aparece en el texto original del artículo 84 del Decreto 641/2002. No se localizó una copia oficial independiente del Decreto 809/2002 en esta auditoría; conservar la versión 641 como histórica y no inferir prevalencia ni vigencia. Esta nota editorial no integra el decreto.",
     "fuente": "Decreto E. N° 641/2002 – Incorporación de los artículos 83 a 87 al Reglamento de Sumarios para el Personal Docente",
     "documento": "Decreto E. N° 641/2002",
     "titulo_documento": "Incorporación de los artículos 83 a 87 al Reglamento de Sumarios para el Personal Docente",
@@ -326,6 +442,15 @@
       "vigencia",
       "Decreto 809",
       "versiones"
-    ]
+    ],
+    "id": "DEC641-NOTA-013",
+    "norma_origen": "Decreto E. 641/2002",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://www.catamarca.edu.ar/dsdt/wp-content/uploads/2021/08/Dcto.641-2002-Agrega-Art.83-AL-87-al-Reglamento-de-Sumarios.pdf",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Documento histórico cotejado con la publicación oficial del Decreto E. 641/2002; no certifica vigencia actual.",
+    "referencias_normativas_cruzadas": [],
+    "estado_documental": "Nota de control: discrepancia documentada entre publicación oficial del Decreto 641/2002 y compilación oficial del Digesto atribuida al Decreto 809/2002; texto 809 no cotejado desde copia independiente."
   }
 ]

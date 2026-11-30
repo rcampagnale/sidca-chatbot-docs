@@ -1,6 +1,6 @@
 {
-  "version": "1.11.0",
-  "actualizado": "2026-11-28",
+  "version": "1.12.0",
+  "actualizado": "2026-11-29",
   "descripcion": "Índice central de fuentes documentales que consume el backend del chatbot SiDCa.",
   "fuentes": [
     {
@@ -54,16 +54,16 @@
     {
       "id": "sumarios_decreto_413_2000",
       "dominio": "sumarios",
-      "nombre": "Reglamento de Sumarios para el Personal Docente",
-      "referencia": "Decreto C.E. Nº 413/2000",
+    "nombre": "Reglamento de Sumarios para el Personal Docente (arts. 1–82; arts. 83–87 separados)",
+    "referencia": "Decreto C.E. Nº 413/2000; art. 25 actualizado por Decreto T.R. y H. Nº 682/2021; arts. 83–87 fuera de la fuente operativa por discrepancia con Decreto E. Nº 809/2002",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_413_2000_sumarios_docentes.json",
       "activo": false
     },
     {
       "id": "sumarios_decreto_641_2002",
       "dominio": "sumarios",
-      "nombre": "Ampliación del Reglamento de Sumarios Docentes",
-      "referencia": "Decreto E. Nº 641/2002 – Incorporación de los artículos 83 a 87",
+    "nombre": "Antecedente histórico del Reglamento de Sumarios Docentes",
+    "referencia": "Decreto E. Nº 641/2002 – versión histórica de los artículos 83 a 87; incluye plazo de 48 horas en art. 84, divergente de la compilación atribuida al Decreto E. Nº 809/2002",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_641_2002_sumarios_docentes.json",
       "activo": false
     },
@@ -103,7 +103,7 @@
       "id": "ley_26206_educacion_nacional",
       "dominio": "general",
       "nombre": "Ley de Educación Nacional",
-      "referencia": "Ley Nacional Nº 26.206 – Ley de Educación Nacional y sus modificaciones",
+    "referencia": "Ley Nacional Nº 26.206 – texto actualizado y modificaciones; artículo 9 derogado desde el ejercicio fiscal 2026",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/ley_26206_educacion_nacional.json",
       "activo": false
     },
@@ -119,7 +119,7 @@
       "id": "decreto_ley_3387_educacion_privada",
       "dominio": "general",
       "nombre": "Ley de Enseñanza Privada de Catamarca",
-      "referencia": "Decreto-Ley Nº 3387/1978 – Decreto ECyT Nº 448/2009 – Disposición DPEPGeP Nº 871/2007",
+    "referencia": "Decreto-Ley Nº 3387/1978 – corpus parcial limitado a los artículos 38–40 según Ley Nº 4357; los artículos faltantes, truncados y otros instrumentos están separados",
       "url": "https://raw.githubusercontent.com/rcampagnale/sidca-chatbot-docs/main/decreto_ley_3387_educacion_privada.json",
       "activo": false
     },

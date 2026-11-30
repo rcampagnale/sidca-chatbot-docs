@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "LEY3387-TEXTO-0001",
+    "tipo": "texto_documental",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "Decreto-Ley Nº 3387\nLEY DE ENSEÑANZA PRIVADA",
+    "parrafos_docx": [
+      1,
+      2
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0003",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO I",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "TITULO I\nCAPITULO UNICO\nDisposiciones Generales",
+    "parrafos_docx": [
+      3,
+      6
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-001",
+    "tipo": "articulo",
+    "articulo": "Artículo 1",
+    "numero_articulo": 1,
+    "seccion": "TITULO I",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 1.– Por la presente Ley, el Estado Provincial garantiza el funcionamiento de establecimientos de enseñanza privada, que aseguren la formación integral del educando y la promoción, difusión y transmisión de la cultura y del patrimonio común de los valores fundamentales de la nacionalidad, acorde con la tradición histórica.",
+    "parrafos_docx": [
+      7,
+      7
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 1",
+      "TITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-002",
+    "tipo": "articulo",
+    "articulo": "Artículo 2",
+    "numero_articulo": 2,
+    "seccion": "TITULO I",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 2.– Todos los establecimientos de enseñanza privada que funcionen en el territorio de la Provincia, cualquiera sea su naturaleza, ajustarán su creación, organización, funcionamiento y relaciones con el Estado a las prescripciones de la presente Ley.",
+    "parrafos_docx": [
+      8,
+      8
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 2",
+      "TITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-003",
+    "tipo": "articulo",
+    "articulo": "Artículo 3",
+    "numero_articulo": 3,
+    "seccion": "TITULO I",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 3.– A los efectos de la aplicación de los dispositivos contenidos en este ordenamiento, los establecimientos de enseñanza privada se clasifican en:\na) Adscriptos a la enseñanza oficial: son los establecimientos de enseñanza privada fiscalizados por el Estado, ya sean subvencionados o no.\nb) Libres o Academias: aquellos establecimientos en que se imparten enseñanza de acuerdo con planes oficiales y aquellos otros en que se dicten o impartan estudios y capacitaciones de diversas naturaleza.",
+    "parrafos_docx": [
+      9,
+      11
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 3",
+      "TITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0012",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "TITULO II\nDe los establecimientos",
+    "parrafos_docx": [
+      12,
+      13
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0014",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "CAPITULO I\nEstablecimientos adscriptos",
+    "parrafos_docx": [
+      14,
+      15
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-004",
+    "tipo": "articulo",
+    "articulo": "Artículo 4",
+    "numero_articulo": 4,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 4.– La adscripción es el medio por el cual el Estado provincial garantiza los beneficios de la presente Ley a los establecimientos de enseñanza privada.",
+    "parrafos_docx": [
+      16,
+      16
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 4",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-005",
+    "tipo": "articulo",
+    "articulo": "Artículo 5",
+    "numero_articulo": 5,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 5.– Los establecimientos adscriptos se designarán con el nombre que adoptaren, con el siguiente agregado: “Adscripto a la enseñanza oficial”. No podrán ser designados con nombres de personas de existencia visible ni en idioma extranjero.",
+    "parrafos_docx": [
+      17,
+      17
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 5",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-006",
+    "tipo": "articulo",
+    "articulo": "Artículo 6",
+    "numero_articulo": 6,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 6.– Los establecimientos adscriptos podrán impartir enseñanza preescolar, primaria, diferencial, media, especial, artística y superior, de acuerdo con los planes de estudios oficiales o aprobados oficialmente.",
+    "parrafos_docx": [
+      18,
+      18
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 6",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-007",
+    "tipo": "articulo",
+    "articulo": "Artículo 7",
+    "numero_articulo": 7,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 7.– La solicitud de adscripción deberá reunir los siguientes requisitos:\na) Cumplimiento del fin y objetivos que establecen las leyes que rigen la enseñanza en los establecimientos oficiales.\nb) Adopción del plan de estudios vigente en los establecimientos oficiales del nivel o rama de la enseñanza que se procure impartir, sin perjuicio de lo dispuesto en el Artículo 8.\nc) Desarrollo de los contenidos mínimos establecidos para cada área o asignatura, de modo que el conjunto de conocimientos impartidos en cada ciclo escolar no sea inferior al incluido para el mismo ciclo y tipo de establecimiento en los lineamientos curriculares de las escuelas oficiales.\nd) Que el número de alumnos por grado o curso no sea inferior al mínimo establecido por la reglamentación para las distintas zonas y tipos de enseñanza.\ne) Que el personal docente posea los títulos y reúna los requisitos mínimos reglamentarios exigidos en los establecimientos oficiales.\nf) Que el personal docente perciba remuneración no inferior a la establecida en cada caso para los docentes dependientes de la Provincia.",
+    "parrafos_docx": [
+      19,
+      25
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 7",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-008",
+    "tipo": "articulo",
+    "articulo": "Artículo 8",
+    "numero_articulo": 8,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 8.– Los establecimientos adscriptos podrán proponer planes de estudios y lineamientos curriculares propios, los cuales serán autorizados por la Dirección General de Enseñanza Privada y sujetos a aprobación definitiva por el Poder Ejecutivo.",
+    "parrafos_docx": [
+      26,
+      26
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 8",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-009",
+    "tipo": "articulo",
+    "articulo": "Artículo 9",
+    "numero_articulo": 9,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 9.– La solicitud de adscripción será resuelta por Resolución de la Dirección General de Enseñanza Privada sujeta a ratificación o rechazo del Poder Ejecutivo, el que deberá dictar el decreto respectivo dentro del término de 60 (sesenta) días hábiles de haberle sido elevadas las actuaciones. Vencido dicho plazo sin que el Poder Ejecutivo haya dictado el Decreto, la Resolución quedará firme y se tendrá por concedida la adscripción.",
+    "parrafos_docx": [
+      27,
+      27
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 9",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-010",
+    "tipo": "articulo",
+    "articulo": "Artículo 10",
+    "numero_articulo": 10,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 10.– La Resolución de la Dirección General de Enseñanza Privada denegatoria de la adscripción dará lugar a los recursos de reconsideración, apelación y nulidad.",
+    "parrafos_docx": [
+      28,
+      28
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 10",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-011",
+    "tipo": "articulo",
+    "articulo": "Artículo 11",
+    "numero_articulo": 11,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 11.– El rechazo de la solicitud de adscripción no dará lugar a la convalidación de los estudios.",
+    "parrafos_docx": [
+      29,
+      29
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 11",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-012",
+    "tipo": "articulo",
+    "articulo": "Artículo 12",
+    "numero_articulo": 12,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 12.– La adscripción faculta al establecimiento para matricular, calificar, examinar, promover y aplicar el régimen disciplinario y de asistencia de acuerdo con las normas establecidas para las escuelas oficiales y otorgar pases, certificados, títulos y diplomas, previo control de la Dirección General de Enseñanza Privada.",
+    "parrafos_docx": [
+      30,
+      30
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 12",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-013",
+    "tipo": "articulo",
+    "articulo": "Artículo 13",
+    "numero_articulo": 13,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 13.– La adscripción constituye al establecimiento en depositario de la documentación, la que por pertenecer al Estado integra el archivo de documentación oficial. En caso de caducidad de la adscripción, la documentación será entregada a la Dirección General de Enseñanza Privada.",
+    "parrafos_docx": [
+      31,
+      31
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 13",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-014",
+    "tipo": "articulo",
+    "articulo": "Artículo 14",
+    "numero_articulo": 14,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO I",
+    "subseccion": "",
+    "contenido": "ARTICULO 14.– La adscripción no podrá ser cedida a título oneroso o gratuito. La transmisión del establecimiento a título singular o universal podrá ser autorizada por la Dirección General de Enseñanza Privada, siempre que el nuevo propietario reúna los requisitos establecidos por la presente Ley para la concesión de la adscripción.",
+    "parrafos_docx": [
+      32,
+      32
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 14",
+      "TITULO II",
+      "CAPITULO I"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0033",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO II:",
+    "subseccion": "",
+    "contenido": "CAPITULO II:\nDe las suspensión de las actividades y de la suspensión y caducidad de la adscripción",
+    "parrafos_docx": [
+      33,
+      34
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II",
+      "CAPITULO II:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-015",
+    "tipo": "articulo",
+    "articulo": "Artículo 15",
+    "numero_articulo": 15,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO II:",
+    "subseccion": "",
+    "contenido": "ARTICULO 15.– Los establecimientos adscriptos podrán suspender total o parcialmente su  funcionamiento, por un término no mayor de un año lectivo, siempre que medie causa justificada y previa autorización de la Dirección General de Enseñanza Privada. La suspensión deberá solicitarse con un mínimo de 30 (treinta) días antes de la iniciación del año escolar.",
+    "parrafos_docx": [
+      35,
+      35
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 15",
+      "TITULO II",
+      "CAPITULO II:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-016",
+    "tipo": "articulo",
+    "articulo": "Artículo 16",
+    "numero_articulo": 16,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO II:",
+    "subseccion": "",
+    "contenido": "ARTICULO 16.– En caso de suspensión total el establecimiento no percibirá del Estado ningún aporte, pero si la suspensión es parcial el aporte será disminuido en proporción a la parte suspendida.",
+    "parrafos_docx": [
+      36,
+      36
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 16",
+      "TITULO II",
+      "CAPITULO II:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-017",
+    "tipo": "articulo",
+    "articulo": "Artículo 17",
+    "numero_articulo": 17,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO II:",
+    "subseccion": "",
+    "contenido": "ARTICULO 17.– La adscripción caducará en los siguientes casos:\na) Por renuncia expresa del propietario.\nb) Cuando el propietario perdiere su buen concepto y solvencia.\nc) Cuando el propietario hubiere cedido la adscripción.\nd) Cuando el establecimiento desarrolle actividades contrarias a los principios establecidos en la Constitución Nacional y Provincial o en las leyes vigentes.\ne) Por incumplimiento reiterado o doloso de las normas establecidas por la presente Ley o su reglamentación.\nf) Por la alteración del funcionamiento del establecimiento, imputable al propietario.\ng) Por el incumplimiento de las obligaciones que como depositario de la documentación oficial tiene el establecimiento.\nh) Cuando el establecimiento no reanude sus actividades después de transcurrido el plazo para el cual fue autorizado a suspender su funcionamiento.\ni) Por la pérdida de la personería jurídica acordada.\nj) Cuando las condiciones del local dejaren de ser apropiadas para el funcionamiento de un establecimiento local.",
+    "parrafos_docx": [
+      37,
+      47
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 17",
+      "TITULO II",
+      "CAPITULO II:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-018",
+    "tipo": "articulo",
+    "articulo": "Artículo 18",
+    "numero_articulo": 18,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO II:",
+    "subseccion": "",
+    "contenido": "ARTICULO 18.- La caducidad será decretada por el Poder Ejecutivo, previa Resolución fundada de la Dirección General de Enseñanza Privada, quien deberá acreditar fehacientemente la causal invocada.",
+    "parrafos_docx": [
+      48,
+      48
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 18",
+      "TITULO II",
+      "CAPITULO II:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0049",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "CAPITULO III:\nDe los propietarios",
+    "parrafos_docx": [
+      49,
+      50
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-019",
+    "tipo": "articulo",
+    "articulo": "Artículo 19",
+    "numero_articulo": 19,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 19.– Para otorgar la adscripción a los establecimientos privados, los propietarios deberán reunir los siguientes requisitos:\na) Ser personas de existencia visible o ideal constituida de conformidad con las exigencias establecidas en la legislación vigente.\nb) Gozar de buen concepto, que será acreditado mediante información actuada, a cuyo efecto la Dirección General de Enseñanza Privada recabará testimonio de personas o entidades vinculadas con el medio en que el establecimiento desarrollará su actividad.\nCuando se trate de personas de existencia ideal sus integrantes y representantes deberán acreditar que gozan de buen concepto mediante el procedimiento señalado.\nc) Acreditar solvencia suficiente para garantizar la continuidad del funcionamiento normal del establecimiento, por un período que abarque por lo menos los tres primeros años del plan de estudios adoptado.\nd) Ser titular del dominio del inmueble o acreditar tener derecho a su uso por un período no menor de tres años y contar con los muebles, útiles y material didáctico, técnico y pedagógico necesarios para el desarrollo de la enseñanza a impartir.",
+    "parrafos_docx": [
+      51,
+      56
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 19",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-020",
+    "tipo": "articulo",
+    "articulo": "Artículo 20",
+    "numero_articulo": 20,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 20.– Los propietarios en sus relaciones con el Estado a los fines de la presente Ley, podrán actuar por sí o por apoderados con mandato registrado ante la Dirección General de Enseñanza Privada y deberán fijar domicilio dentro del territorio de la Provincia a todos los efectos  legales.",
+    "parrafos_docx": [
+      57,
+      57
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 20",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-021",
+    "tipo": "articulo",
+    "articulo": "Artículo 21",
+    "numero_articulo": 21,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 21.– Los propietarios y/o apoderados deberán inscribirse en la Dirección General de  Enseñanza Privada, que a tal fin llevará un\nregistro conforme lo determine la reglamentación.",
+    "parrafos_docx": [
+      58,
+      59
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 21",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-022",
+    "tipo": "articulo",
+    "articulo": "Artículo 22",
+    "numero_articulo": 22,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 22.– Los propietarios serán responsables del funcionamiento integral del establecimiento y del archivo de la documentación\noficial, sin perjuicio de la responsabilidad que al respecto corresponde al personal directivo y docente. Decretada la caducidad de la adscripción, el propietario será responsable de la remisión de toda documentación a la Dirección General de Enseñanza Privada.",
+    "parrafos_docx": [
+      60,
+      61
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 22",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-023",
+    "tipo": "articulo",
+    "articulo": "Artículo 23",
+    "numero_articulo": 23,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 23.– Las obligaciones contraídas por los propietarios o apoderados con su personal o terceros no responsabilizan ni obligan en modo alguno al Estado.",
+    "parrafos_docx": [
+      62,
+      62
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 23",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-024",
+    "tipo": "articulo",
+    "articulo": "Artículo 24",
+    "numero_articulo": 24,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 24.– La transgresión a cualquiera de las disposiciones de la presente Ley, de su reglamentación o de las resoluciones que expida para su cumplimiento la Dirección General de Enseñanza Privada, hará pasible a los establecimientos de las siguientes sanciones de acuerdo a la gravedad de la falta:\na) Apercibimiento con anotación en el legajo del establecimiento. Cuando el establecimiento pertenezca a sociedades, el apercibimiento corresponde a sus representantes, directores o propietarios.\nb) Multa de hasta 10% del aporte correspondiente a un mes. En caso del establecimiento que no percibe aportes la multa ascenderá al 10% de los aranceles mensuales que perciba el instituto por todo concepto.\nc) Inhabilitación temporaria del establecimiento o de los propietarios, con suspensión del aporte.\nd) Cancelación de la adscripción y la consiguiente pérdida del aporte. En los casos de los incisos b, c y d deberá labrarse sumario que asegure el derecho de defensa.",
+    "parrafos_docx": [
+      63,
+      67
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 24",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-025",
+    "tipo": "articulo",
+    "articulo": "Artículo 25",
+    "numero_articulo": 25,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO III:",
+    "subseccion": "",
+    "contenido": "ARTICULO 25.– La sanción del inciso a) del artículo anterior, dará lugar al recurso de reconsideración; en los demás casos, también a los de apelación y nulidad.",
+    "parrafos_docx": [
+      68,
+      68
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 25",
+      "TITULO II",
+      "CAPITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0069",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO IV:",
+    "subseccion": "",
+    "contenido": "CAPITULO IV:\nDe los alumnos",
+    "parrafos_docx": [
+      69,
+      70
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II",
+      "CAPITULO IV:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-026",
+    "tipo": "articulo",
+    "articulo": "Artículo 26",
+    "numero_articulo": 26,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO IV:",
+    "subseccion": "",
+    "contenido": "ARTICULO 26.– Los establecimientos adscriptos sólo podrán admitir alumnos regulares.",
+    "parrafos_docx": [
+      71,
+      71
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 26",
+      "TITULO II",
+      "CAPITULO IV:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-027",
+    "tipo": "articulo",
+    "articulo": "Artículo 27",
+    "numero_articulo": 27,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO IV:",
+    "subseccion": "",
+    "contenido": "ARTICULO 27.– Los alumnos de los establecimientos adscriptos estarán sujetos a las mismas reglamentaciones que los alumnos de los establecimientos oficiales, sin perjuicio de las que establezcan los reglamentos internos de cada unidad escolar.",
+    "parrafos_docx": [
+      72,
+      72
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 27",
+      "TITULO II",
+      "CAPITULO IV:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0073",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO V:",
+    "subseccion": "",
+    "contenido": "CAPITULO V:\nDe los certificados, títulos y diplomas",
+    "parrafos_docx": [
+      73,
+      74
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO II",
+      "CAPITULO V:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-028",
+    "tipo": "articulo",
+    "articulo": "Artículo 28",
+    "numero_articulo": 28,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO V:",
+    "subseccion": "",
+    "contenido": "ARTICULO 28.– Los certificados, títulos y diplomas expedidos por los establecimientos adscriptos tendrán la misma validez que los otorgados por los establecimientos oficiales. La reglamentación establecerá el trámite y los requisitos para el cumplimiento de lo exigido por el artículo",
+    "parrafos_docx": [
+      75,
+      75
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 28",
+      "TITULO II",
+      "CAPITULO V:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-029",
+    "tipo": "articulo",
+    "articulo": "Artículo 29",
+    "numero_articulo": 29,
+    "seccion": "TITULO II",
+    "capitulo": "CAPITULO V:",
+    "subseccion": "",
+    "contenido": "ARTICULO 29.– Al autorizar un determinado plan de estudios para ser puesto en vigencia en los establecimientos privados, el Poder Ejecutivo determinará el título y sus alcances o su equiparación con los de orden oficial.",
+    "parrafos_docx": [
+      76,
+      76
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 29",
+      "TITULO II",
+      "CAPITULO V:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0077",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO III:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "TITULO III:\nDel Personal Docente",
+    "parrafos_docx": [
+      77,
+      78
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO III:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0079",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO III:",
+    "capitulo": "CAPITULO I:",
+    "subseccion": "",
+    "contenido": "CAPITULO I:\nDisposiciones Generales",
+    "parrafos_docx": [
+      79,
+      80
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO III:",
+      "CAPITULO I:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-030",
+    "tipo": "articulo",
+    "articulo": "Artículo 30",
+    "numero_articulo": 30,
+    "seccion": "TITULO III:",
+    "capitulo": "CAPITULO I:",
+    "subseccion": "",
+    "contenido": "ARTICULO 30.– Se considera docente, a los efectos de esta Ley, a quien imparte, dirige, fiscaliza u orienta la educación general y la enseñanza sistematizada, así como quien colabora directamente en esas funciones con sujeción a normas pedagógicas y reúna los títulos y requisitos exigidos por esta Ley.",
+    "parrafos_docx": [
+      81,
+      81
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 30",
+      "TITULO III:",
+      "CAPITULO I:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-031",
+    "tipo": "articulo",
+    "articulo": "Artículo 31",
+    "numero_articulo": 31,
+    "seccion": "TITULO III:",
+    "capitulo": "CAPITULO I:",
+    "subseccion": "",
+    "contenido": "ARTICULO 31.– Acorde con las caraterísticas propias de cada establecimiento y conforme con las normas vigentes en el orden oficial y a los efectos del aporte estatal, la Dirección General de Enseñanza Privada fijará la respectiva planta funcional del personal directivo, docente y auxiliar de la docencia.",
+    "parrafos_docx": [
+      82,
+      82
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 31",
+      "TITULO III:",
+      "CAPITULO I:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-032",
+    "tipo": "articulo",
+    "articulo": "Artículo 32",
+    "numero_articulo": 32,
+    "seccion": "TITULO III:",
+    "capitulo": "CAPITULO I:",
+    "subseccion": "",
+    "contenido": "ARTICULO 32.– El personal directivo, docente y auxiliar de la docencia tiene dercho a:\na) La estabilidad, conforme con las leyes laborales que reglan la materia;\nb) Una retribución no inferior a la que perciban los docente de la enseñanza oficial;\nc) Las bonificaciones, cualquiera sea su naturaleza, conforme a las que perciban sus similares del orden oficial; registrará en libros rubricados en la forma y con los controles de inspección que disponga la reglamentación.",
+    "parrafos_docx": [
+      83,
+      86
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 32",
+      "TITULO III:",
+      "CAPITULO I:"
+    ],
+    "estado_documental": "Fragmento truncado excluido del corpus operativo; conservar solo como evidencia de la fuente incompleta."
+  },
+  {
+    "id": "LEY3387-TEXTO-0087",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO VI:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "TITULO VI:\nDe los Establecimientos Libres",
+    "parrafos_docx": [
+      87,
+      88
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO VI:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-076",
+    "tipo": "articulo",
+    "articulo": "Artículo 76",
+    "numero_articulo": 76,
+    "seccion": "TITULO VI:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 76.– Los establecimientos libres deberán cumplimentar las siguientes exigencias básicas:\na) Registro previo del establecimiento y de la persona física o ideal propietaria del mismo. El Poder Ejecutivo impondrá los medios necesarios y la oportunidad para su cumplimiento.\nb) Disponer de local escolar adecuado en cuanto a seguridad e higiene.\nc) Enseñanza impartida en idioma castellano, salvo que se trate de escuelas de lenguas extranjeras.\nd) Respeto a la moral y las buenas costumbres.\ne) No divulgación de doctrinas contrarias a los ideales democráticos y a los principios fundamentales de nuestra Constitución y al patrimonio común de los valores de la nacionalidad.\nf) Otorgar diplomas o certificados que guarden relación con los estudios efectivamente realizados y que no importen falsedad o fraude. La violación de este dispositivo podrá determinar la suspención temporaria o la clausura definitiva del establecimiento infractor, sin perjuicio de las responsabilidades de otro tipo que puedan corresponderle al propietario del establecimiento.\nLa Dirección General podrá por denuncias o de oficio, efectuar las inspecciones que crea convenientes.",
+    "parrafos_docx": [
+      89,
+      96
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 76",
+      "TITULO VI:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-TEXTO-0097",
+    "tipo": "encabezado",
+    "articulo": null,
+    "numero_articulo": null,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "TITULO VII:\nDisposiciones Transitorias",
+    "parrafos_docx": [
+      97,
+      98
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-077",
+    "tipo": "articulo",
+    "articulo": "Artículo 77",
+    "numero_articulo": 77,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 77.– Hasta tanto se disponga de las previsiones presupuestarias correspondientes, queda suspendida la vigencia del título IV de la presente ley, referido al Gobierno Escolar, el cual será ejercido por cada rama de la enseñanza conforme los niveles y modalidades de las unidades escolares.",
+    "parrafos_docx": [
+      99,
+      99
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 77",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-078",
+    "tipo": "articulo",
+    "articulo": "Artículo 78",
+    "numero_articulo": 78,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 78.– La estabilidad que acuerda la presente ley queda suspendida durante la vigencia de la Ley 3090.",
+    "parrafos_docx": [
+      100,
+      100
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 78",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-079",
+    "tipo": "articulo",
+    "articulo": "Artículo 79",
+    "numero_articulo": 79,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 79.– La realización de los actos eleccionarios que se consignan en la presente ley para la integración del Consejo Asesor quedarán en suspenso durante la vigencia de la Ley Nacional 21.356 .",
+    "parrafos_docx": [
+      101,
+      101
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 79",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-080",
+    "tipo": "articulo",
+    "articulo": "Artículo 80",
+    "numero_articulo": 80,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 80.– Los propietarios de inmuebles donde actualmente funcionan escuelas oficiales, que deseen organizar en los mismos establecimientos de enseñanza privada, deberán absorber su personal docente.",
+    "parrafos_docx": [
+      102,
+      102
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 80",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-081",
+    "tipo": "articulo",
+    "articulo": "Artículo 81",
+    "numero_articulo": 81,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 81.– Los docentes afectados por lo dispuesto en el artículo anterior podrán optar por única vez a continuar bajo el régimen de las escuelas fiscales provinciales o bien a revistar en los establecimientos de enseñanza privada.",
+    "parrafos_docx": [
+      103,
+      103
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 81",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-082",
+    "tipo": "articulo",
+    "articulo": "Artículo 82",
+    "numero_articulo": 82,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "*ARTICULO 82.– La Dirección General de Enseñanza Privada de Nivel Medio y Superior se regirá por las disposiciones establecidas en la Ley 3387 para la enseñanza Pre-primaria y primaria, en cuanto corresponda a sus niveles y por las demás normas vigentes para Orden Oficial en lo que fuere pertinente.\n*Modificado por Artículo 4 Ley Nº 4357 (BO 15/08/1986))",
+    "parrafos_docx": [
+      104,
+      105
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 82",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  },
+  {
+    "id": "LEY3387-ART-083",
+    "tipo": "articulo",
+    "articulo": "Artículo 83",
+    "numero_articulo": 83,
+    "seccion": "TITULO VII:",
+    "capitulo": "",
+    "subseccion": "",
+    "contenido": "ARTICULO 83.– Comuníquese, publíquese, dése al Registro Oficial y Archívese.",
+    "parrafos_docx": [
+      106,
+      106
+    ],
+    "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
+    "documento": "Decreto-Ley 3387",
+    "titulo_documento": "Ley de Enseñanza Privada",
+    "jurisdiccion": "Catamarca",
+    "dominio": "educacion_provincial",
+    "estado_vigencia": "Texto de la fuente aportada; vigencia y modificaciones posteriores no verificadas.",
+    "keywords": [
+      "Decreto-Ley 3387",
+      "Ley de Enseñanza Privada",
+      "Artículo 83",
+      "TITULO VII:"
+    ],
+    "estado_documental": "Excluido del corpus operativo v1.12.0 hasta cotejo íntegro con fuente oficial; conservado sin pérdida en archivo separado."
+  }
+]
