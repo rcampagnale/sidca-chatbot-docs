@@ -1,5 +1,6 @@
 [
   {
+    "id": "DEC413-VISTO",
     "articulo": "Visto",
     "titulo_articulo": "Visto",
     "contenido": "VISTO:\nEl Decreto G.(E.C.) N° 3776/77 Reglamento de Sumarios para el Personal Docente y la Ley N° 3122, y",
@@ -18,7 +19,14 @@
       "Catamarca",
       "Decreto 413",
       "visto"
-    ]
+    ],
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Considerandos",
@@ -39,7 +47,15 @@
       "Catamarca",
       "Decreto 413",
       "considerandos"
-    ]
+    ],
+    "id": "DEC413-CONSIDERANDOS",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 1",
@@ -61,7 +77,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-001",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 1,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 2",
@@ -83,7 +107,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-002",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 2,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 3",
@@ -105,7 +137,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-003",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 3,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 4",
@@ -127,7 +167,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-004",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 4,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 5",
@@ -149,7 +197,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-005",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 5,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Decreto Artículo 6",
@@ -171,7 +227,15 @@
       "Decreto 413",
       "decreto",
       "artículo"
-    ]
+    ],
+    "id": "DEC413-DECRETO-ART-006",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 6,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 1",
@@ -200,7 +264,15 @@
       "docente"
     ],
     "capitulo": "CAPITULO I",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-001",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 1,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 2",
@@ -230,7 +302,15 @@
       "competencia"
     ],
     "capitulo": "CAPITULO I",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-002",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 2,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 3",
@@ -261,7 +341,15 @@
       "sobre"
     ],
     "capitulo": "CAPITULO II",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-003",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 3,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 4",
@@ -291,7 +379,15 @@
       "titular"
     ],
     "capitulo": "CAPITULO II",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-004",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 4,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 5",
@@ -319,7 +415,15 @@
       "dispuesto"
     ],
     "capitulo": "CAPITULO II",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-005",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 5,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 6",
@@ -349,7 +453,15 @@
       "imputado"
     ],
     "capitulo": "CAPITULO II",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-006",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 6,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 7",
@@ -380,7 +492,15 @@
       "tendrán"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-007",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 7,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 8",
@@ -412,7 +532,15 @@
       "motivos"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-008",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 8,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 9",
@@ -440,7 +568,15 @@
       "investigación"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-009",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 9,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 10",
@@ -470,7 +606,15 @@
       "dirección"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-010",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 10,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 11",
@@ -501,7 +645,15 @@
       "efectos"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-011",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 11,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 12",
@@ -532,7 +684,15 @@
       "justifiquen"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-012",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 12,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 13",
@@ -560,7 +720,15 @@
       "sumariante"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-013",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 13,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 14",
@@ -587,7 +755,15 @@
       "sumariante"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-014",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 14,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 15",
@@ -617,7 +793,15 @@
       "instructores"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-015",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 15,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 16",
@@ -646,7 +830,15 @@
       "director"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-016",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 16,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 17",
@@ -677,7 +869,15 @@
       "personal"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-017",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 17,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 18",
@@ -709,7 +909,15 @@
       "refrendar"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-018",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 18,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 19",
@@ -739,7 +947,15 @@
       "sumariante"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-019",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 19,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 20",
@@ -768,7 +984,15 @@
       "destinada"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-020",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 20,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 21",
@@ -797,7 +1021,15 @@
       "anterior"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-021",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 21,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 22",
@@ -825,7 +1057,15 @@
       "cinco"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-022",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 22,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 23",
@@ -853,7 +1093,15 @@
       "impongan"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-023",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 23,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 24",
@@ -884,12 +1132,20 @@
       "mensualmente"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-024",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 24,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 25",
     "titulo_articulo": "Anexo - Artículo 25: DE LA INHIBICION Y RECUSACION: El Director de Sumarios, el Instructor Sumariante",
-    "contenido": "ARTICULO 25°: DE LA INHIBICION Y RECUSACION: El Director de Sumarios, el Instructor Sumariante y el Secretario actuante podrán\nINHIBIRSE o ser RECUSADO con expresión de causa.\nLa inhibición espontánea de los Funcionarios actuantes, deberá efectuarse inmediatamente al tomar conocimiento de la causal de inhibición.\nEn el supuesto que la inhibición o recusación recaiga sobre el Director de Sumarios, lo subrogará el Director de Asuntos Jurídicos y\nLegislación dependiente del Ministerio de Cultura y Educación.",
+    "contenido": "ARTÍCULO 25° (Texto según Dcto. T.R. y H. N° 682/21, art. 2°): De la inhibición y recusación: El Director Provincial de Sumarios Docentes, el Instructor Sumariantes y el Secretario Actuante podrán INHIBIRSE o ser RECUSADOS con expresión de causa. La inhibición espontánea de los funcionarios actuantes, deberá efectuarse inmediatamente al tomar conocimiento de la causal de inhibición. En el supuesto que la inhibición o recusación recaiga sobre el Director Provincial de Sumarios Docentes, lo subrogará otro funcionario de igual rango o superior al mismo, designado por Resolución del Ministerio de Trabajo y Recursos Humanos.",
     "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
     "documento": "Decreto C.E. N° 413/2000",
     "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
@@ -913,7 +1169,22 @@
       "sumariante"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Texto actualizado cotejado con el PDF oficial; el texto originario se conserva en sumarios_historicos_respaldo_v1.12.json.",
+    "id": "DEC413-ANEXO-ART-025",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 25,
+    "estado_vigencia": "Texto actualizado según fuente oficial por Decreto T.R. y H. 682/2021; vigencia posterior individual pendiente de verificación.",
+    "referencias_normativas_cruzadas": [],
+    "actualizacion": {
+      "estado": "texto actualizado",
+      "norma": "Decreto T.R. y H. 682/2021",
+      "articulo_modificatorio": 2,
+      "fuente": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+      "fecha": "2021"
+    }
   },
   {
     "articulo": "Anexo Artículo 26",
@@ -940,7 +1211,15 @@
       "recusación"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-026",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 26,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 27",
@@ -969,7 +1248,15 @@
       "invocadas"
     ],
     "capitulo": "CAPITULO III",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-027",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 27,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 28",
@@ -999,7 +1286,15 @@
       "constará"
     ],
     "capitulo": "CAPITULO IV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-028",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 28,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 29",
@@ -1028,7 +1323,15 @@
       "sumarial"
     ],
     "capitulo": "CAPITULO V",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-029",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 29,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 30",
@@ -1057,7 +1360,15 @@
       "pertinente"
     ],
     "capitulo": "CAPITULO VI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-030",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 30,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 31",
@@ -1084,7 +1395,15 @@
       "contener"
     ],
     "capitulo": "CAPITULO VI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-031",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 31,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 32",
@@ -1111,7 +1430,15 @@
       "presentarse"
     ],
     "capitulo": "CAPITULO VI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-032",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 32,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 33",
@@ -1143,7 +1470,15 @@
       "deberán"
     ],
     "capitulo": "CAPITULO VI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-033",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 33,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 34",
@@ -1174,7 +1509,15 @@
       "cédula"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-034",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 34,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 35",
@@ -1204,7 +1547,15 @@
       "llevar"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-035",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 35,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 36",
@@ -1232,7 +1583,15 @@
       "investigado"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-036",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 36,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 37",
@@ -1260,7 +1619,15 @@
       "otorgándose"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-037",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 37,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 38",
@@ -1289,7 +1656,15 @@
       "previa"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-038",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 38,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 39",
@@ -1317,7 +1692,15 @@
       "cuando"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-039",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 39,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 40",
@@ -1349,7 +1732,15 @@
       "procesos"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-040",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 40,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 41",
@@ -1378,7 +1769,15 @@
       "deberá"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-041",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 41,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 42",
@@ -1407,7 +1806,15 @@
       "mismo"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-042",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 42,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 43",
@@ -1437,7 +1844,15 @@
       "reconocida"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-043",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 43,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 44",
@@ -1468,7 +1883,15 @@
       "necesario"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-044",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 44,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 45",
@@ -1498,7 +1921,15 @@
       "indagatoria"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-045",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 45,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 46",
@@ -1530,7 +1961,15 @@
       "nombre"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-046",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 46,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 47",
@@ -1561,7 +2000,15 @@
       "asunto"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-047",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 47,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 48",
@@ -1592,7 +2039,15 @@
       "antecedente"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-048",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 48,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 49",
@@ -1623,7 +2078,15 @@
       "firme"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-049",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 49,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 50",
@@ -1654,7 +2117,15 @@
       "identidad"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-050",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 50,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 51",
@@ -1685,7 +2156,15 @@
       "respecto"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-051",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 51,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 52",
@@ -1714,7 +2193,15 @@
       "claras"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-052",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 52,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 53",
@@ -1746,7 +2233,15 @@
       "acción"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-053",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 53,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 54",
@@ -1775,7 +2270,15 @@
       "requieran"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-054",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 54,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 55",
@@ -1807,7 +2310,15 @@
       "leerla"
     ],
     "capitulo": "CAPITULO VII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-055",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 55,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 56",
@@ -1839,7 +2350,15 @@
       "investigado"
     ],
     "capitulo": "CAPITULO VIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-056",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 56,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 57",
@@ -1869,7 +2388,15 @@
       "producirá"
     ],
     "capitulo": "CAPITULO VIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-057",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 57,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 58",
@@ -1898,7 +2425,15 @@
       "merituados"
     ],
     "capitulo": "CAPITULO VIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-058",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 58,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 59",
@@ -1928,7 +2463,15 @@
       "necesidad"
     ],
     "capitulo": "CAPITULO IX",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-059",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 59,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 60",
@@ -1957,7 +2500,15 @@
       "etapa"
     ],
     "capitulo": "CAPITULO IX",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-060",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 60,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 61",
@@ -1985,7 +2536,15 @@
       "normativas"
     ],
     "capitulo": "CAPITULO IX",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-061",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 61,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 62",
@@ -2013,7 +2572,15 @@
       "normativa"
     ],
     "capitulo": "CAPITULO X",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-062",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 62,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 63",
@@ -2044,7 +2611,15 @@
       "aquel"
     ],
     "capitulo": "CAPITULO X",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-063",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 63,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 64",
@@ -2074,7 +2649,15 @@
       "pasible"
     ],
     "capitulo": "CAPITULO X",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-064",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 64,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 65",
@@ -2104,7 +2687,15 @@
       "pasible"
     ],
     "capitulo": "CAPITULO XI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-065",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 65,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 66",
@@ -2132,7 +2723,15 @@
       "casos"
     ],
     "capitulo": "CAPITULO XI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-066",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 66,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 67",
@@ -2163,7 +2762,15 @@
       "pasibles"
     ],
     "capitulo": "CAPITULO XII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-067",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 67,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 68",
@@ -2194,7 +2801,15 @@
       "jerárquico"
     ],
     "capitulo": "CAPITULO XII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-068",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 68,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 69",
@@ -2223,7 +2838,15 @@
       "aplicación"
     ],
     "capitulo": "CAPITULO XII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-069",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 69,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 70",
@@ -2254,7 +2877,15 @@
       "cometió"
     ],
     "capitulo": "CAPITULO XII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-070",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 70,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 71",
@@ -2284,7 +2915,15 @@
       "impugnadas"
     ],
     "capitulo": "CAPITULO XIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-071",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 71,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 72",
@@ -2313,7 +2952,15 @@
       "aplicó"
     ],
     "capitulo": "CAPITULO XIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-072",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 72,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 73",
@@ -2343,7 +2990,15 @@
       "descriptos"
     ],
     "capitulo": "CAPITULO XIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-073",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 73,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 74",
@@ -2373,7 +3028,15 @@
       "etapas"
     ],
     "capitulo": "CAPITULO XIV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-074",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 74,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 75",
@@ -2402,7 +3065,15 @@
       "perentorios"
     ],
     "capitulo": "CAPITULO XIV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-075",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 75,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 76",
@@ -2434,7 +3105,15 @@
       "disposición"
     ],
     "capitulo": "CAPITULO XIV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-076",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 76,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 77",
@@ -2463,7 +3142,15 @@
       "surja"
     ],
     "capitulo": "CAPITULO XIV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-077",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 77,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 78",
@@ -2494,7 +3181,15 @@
       "educación"
     ],
     "capitulo": "CAPITULO XV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-078",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 78,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 79",
@@ -2523,7 +3218,15 @@
       "descripta"
     ],
     "capitulo": "CAPITULO XV",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-079",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 79,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 80",
@@ -2552,7 +3255,15 @@
       "normas"
     ],
     "capitulo": "CAPITULO XVI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-080",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 80,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 81",
@@ -2584,7 +3295,15 @@
       "contraríen"
     ],
     "capitulo": "CAPITULO XVI",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-081",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 81,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Anexo Artículo 82",
@@ -2613,172 +3332,15 @@
       "conocimiento"
     ],
     "capitulo": "CAPITULO XVII",
-    "estado_documental": "texto aportado; vigencia actual no verificada"
-  },
-  {
-    "articulo": "Anexo Artículo 83",
-    "titulo_articulo": "Anexo - Artículo 83: DEL PROCEDIMIENTO SUMARIAL DE BAJA POR ABANDONO DE SERVICIOS, SITUACIONES DE INCOMPATIBILIDAD",
-    "contenido": "* ARTICULO 83°: DEL PROCEDIMIENTO SUMARIAL DE BAJA POR ABANDONO DE SERVICIOS, SITUACIONES DE INCOMPATIBILIDAD DE DOCENTES TITULARES SOBRE CARGOS U HORAS TITULARES, y DEMAS CAUSAS DE SUSTANCIACION RAPIDA Y EXPEDITIVA:\nSuscitada alguna causa de la que prima facie se infiera la configuración de una conducta tipificada como «Abandono de Servicios», o de las detalladas en el introductorio,- entendiendo por «Abandono de Servicios» las inasistencias injustificadas por cinco (5) días consecutivos al mes, diez (l0) o más inasistencias injustificadas, a lo largo de cada ciclo lectivo, el responsable de cada unidad educativa en Area Centralizada, o, en su caso el responsable de nivel dependiente del Ministerio de Educación, notificará dicha novedad a la Dirección de Sumarios del Ministerio de Educación, en planilla de Novedades y dentro del décimo día hábil del mes siguiente en el cual se produjo la causal tipificante del abandono de servicios. En ese mismo acto, los funcionarios docentes anteriormente consignados, deberán elevar, Certificación de servicios del\ndocente, copia debidamente certificada de planillas de firmas, copia certificada de libro de Asistencia del personal docente, último domicilio denunciado por el agente, Certificado de prestación de servicios y/o Tarjeta de asistencia del personal presuntamente responsable, y en relación con los días en que presumiblemente hubiera incurrido en «Abandono de Servicios» como así también todo otro elemento\nprobatorio vinculado a la presunta inconducta objeto de investigación.\na) Avocado el Director de Sumarios del Ministerio de Educación, dictará Disposición determinando, de corresponder, iniciación de «Procedimiento Especial». Asimismo podrá disponer de manera conjunta la preventiva de «Suspensión en el Goce de Haberes», si las circunstancias del caso lo requieren y de manera fundada, designando «Relator Sumariante Ad-Hoc», quien se recibirá del cargo dentro de\nlas 24 hs. de notificado.\nb) Luego de tomado el cargo, el relator citará al presunto responsable a Declaración Investigativa, bajo las premisas estatuidas en los Arts.\n35°, 36°, 37°, 38° y 39° del Decreto C.E. N° 413/2000. En esa ocasión, el agente deberá agregar los elementos probatorios atinentes a las\nfaltas que se investigan y que hagan a su derecho y denunciar los que estuviesen en poder o a cargo de terceros.\nc) Para la substanciación de la prueba, se fijará una única audiencia, la que se celebrará con o sin asistencia del presunto infractor.\nd) Celebrada la audiencia de «Declaración Investigativa», verificada la incomparecencia del docente sin la debida justificación, o celebrada\nla audiencia de prueba, el Instructor emitirá «Informe Final de Procedimiento Especial». El informe final deberá versar sobre lo siguiente:\nrelación circunstanciada de los hechos investigados, valoración de los elementos de prueba acumulados, calificación de la conducta del\ndocente investigado, y determinación de la responsabilidad emergente. Acto seguido, elevará las actuaciones al Director de Sumarios,\nmerituando sobre la prueba e informando sobre la existencia o no de «Abandono de Servicios» y/o inconductas de las referenciadas en el\nintroductorio del presente.\ne) El Director de Sumarios remitirá las actuaciones con el Informe Final del Procedimiento Especial al Tribunal de Disciplina, quién deberá\nexpedirse en un plazo de dos (2) días hábiles administrativos. No cumplimentado ello, se tendrá como pronunciamiento adherido al informe\nfinal del «Procedimiento Especial», debiendo el mismo remitir a la Dirección de Sumarios los obrados, en el mismo plazo, dejando constancia\nen las actuaciones de la fecha remisión del Expediente.\nf) Merituado el «Informe Final del Procedimiento Especial», y tratándose de docentes con situación de revista «suplente o interino» para el\ncaso de Abandono de Servicios, el Director de Sumarios de corresponder una sanción de carácter expulsivo, Dictaminará aconsejando al\nMinisterio la aplicación de una sanción de carácter expulsivo o el Archivo de las actuaciones.\ng) Para el supuesto de docentes con situación de revista «titular», y si de las circunstancias y elementos probatorios de la causa surgiere\npresunta responsabilidad del agente investigado, el Director de Sumarios elevará la misma a la etapa de «Procedimiento Sumarial» o\n«Sumarial Abreviado» bajo las premisas de los Artículos 28°, 59° y ccds. del Decreto C.E. Nº 413/2000, contando el «Procedimiento\nEspecial» con el carácter de etapa de «Investigación Presumarial».\nh) Las autoridades que omitieren elevar el informe de inasistencias injustificadas descripto en el punto d), de manera injustificada, serán\npasibles de las sanciones previstas en el Artículo 70° del Decreto C.E. N° 413/2000.\n* Art. Incorporado por Art. 1º Decreto E. Nº 809 (B.O. 25/10/2002)",
-    "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
-    "documento": "Decreto C.E. N° 413/2000",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "07 de Abril de 2000",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "CAPITULO XVIII",
-    "nivel": "General",
-    "tipo": "anexo",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "anexo",
-      "artículo",
-      "procedimiento",
-      "sumarial",
-      "abandono",
-      "servicios",
-      "situaciones",
-      "incompatibilidad"
-    ],
-    "capitulo": "CAPITULO XVIII",
-    "estado_documental": "texto aportado; vigencia actual no verificada",
-    "norma_incorporacion": "Decreto E. N° 809/2002",
-    "publicacion_incorporacion": "B.O. 25/10/2002",
-    "articulo_norma_incorporacion": 1
-  },
-  {
-    "articulo": "Anexo Artículo 84",
-    "titulo_articulo": "Anexo - Artículo 84: La Disposición de inicio de Procedimiento Especial será notificada en el domicilio",
-    "contenido": "* ARTICULO 84°: La Disposición de inicio de Procedimiento Especial será notificada en el domicilio que hubiese denunciado el docente investigado en el legajo personal de la Unidad Educativa, o en su defecto en el que conste en la última Declaración Jurada de Cargos, que obre en la Dirección Provincial de Personal del Ministerio de Educación. En el mismo Instrumento deberá emplazarse al docente investigado para que constituya domicilio procesal en la Ciudad de San Fernando del Valle de Catamarca, vencido el cual sin que se halla constituido, se lo tendrá por constituido en sede de la Dirección de Sumarios el que subsistirá hasta tanto el docente denuncie otro en el mismo radio urbano, donde serán válidas todas las notificaciones.\n* Art. Incorporado por Art. 2º Decreto E. Nº 809 (B.O. 25/10/2002)",
-    "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
-    "documento": "Decreto C.E. N° 413/2000",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "07 de Abril de 2000",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "CAPITULO XIX",
-    "nivel": "General",
-    "tipo": "anexo",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "anexo",
-      "artículo",
-      "disposición",
-      "inicio",
-      "procedimiento",
-      "especial",
-      "notificada",
-      "domicilio"
-    ],
-    "capitulo": "CAPITULO XIX",
-    "estado_documental": "texto aportado; vigencia actual no verificada",
-    "norma_incorporacion": "Decreto E. N° 809/2002",
-    "publicacion_incorporacion": "B.O. 25/10/2002",
-    "articulo_norma_incorporacion": 2
-  },
-  {
-    "articulo": "Anexo Artículo 85",
-    "titulo_articulo": "Anexo - Artículo 85: ACUMULACIÓN Y DESGLOSE DE ACTUACIONES: El Director de Sumarios podrá disponer de",
-    "contenido": "* ARTICULO 85°: ACUMULACIÓN Y DESGLOSE DE ACTUACIONES: El Director de Sumarios podrá disponer de manera fundada, la acumulación de actuaciones cuando se produzca entre uno o más expedientes identidad de sujeto, objeto o causa, siempre que sea más beneficioso para el mejor trámite de la Investigación en curso. Asimismo, podrá disponerse el desglose cuando ello resultare más conveniente a la celeridad del trámite investigativo o cuando se presenten las circunstancias de los Artículos 25°, 26° y 27° del Decreto C.E. N° 413/2000 – de Recusación o Inhibición.\n* Art. Incorporado por Art. 2º Decreto E. Nº 809 (B.O. 25/10/2002)",
-    "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
-    "documento": "Decreto C.E. N° 413/2000",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "07 de Abril de 2000",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "CAPITULO XIX",
-    "nivel": "General",
-    "tipo": "anexo",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "anexo",
-      "artículo",
-      "acumulación",
-      "desglose",
-      "actuaciones",
-      "director",
-      "podrá",
-      "disponer"
-    ],
-    "capitulo": "CAPITULO XIX",
-    "estado_documental": "texto aportado; vigencia actual no verificada",
-    "norma_incorporacion": "Decreto E. N° 809/2002",
-    "publicacion_incorporacion": "B.O. 25/10/2002",
-    "articulo_norma_incorporacion": 2
-  },
-  {
-    "articulo": "Anexo Artículo 86",
-    "titulo_articulo": "Anexo - Artículo 86: Para los casos de Sumario de docentes de nivel terciario el Dictamen",
-    "contenido": "* ARTICULO 86°: Para los casos de Sumario de docentes de nivel terciario el Dictamen a que hacen referencia los Artículos 28° y 61° del Decreto C.E. N° 413/2000, deberá ser realizado de idéntico modo por los Consejos Consultivos de nivel terciario que disponga la Dirección de Sumarios.\n* Art. Incorporado por Art. 2º Decreto E. Nº 809 (B.O. 25/10/2002)",
-    "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
-    "documento": "Decreto C.E. N° 413/2000",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "07 de Abril de 2000",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "CAPITULO XIX",
-    "nivel": "General",
-    "tipo": "anexo",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "anexo",
-      "artículo",
-      "casos",
-      "sumario",
-      "nivel",
-      "terciario",
-      "dictamen"
-    ],
-    "capitulo": "CAPITULO XIX",
-    "estado_documental": "texto aportado; vigencia actual no verificada",
-    "norma_incorporacion": "Decreto E. N° 809/2002",
-    "publicacion_incorporacion": "B.O. 25/10/2002",
-    "articulo_norma_incorporacion": 2
-  },
-  {
-    "articulo": "Anexo Artículo 87",
-    "titulo_articulo": "Anexo - Artículo 87: Deróguese cualquier norma que se oponga al régimen estatuido por el presente.",
-    "contenido": "* ARTICULO 87°: Deróguese cualquier norma que se oponga al régimen estatuido por el presente. * Art. Incorporado por Art. 2º Decreto E. Nº 809 (B.O. 25/10/2002)",
-    "fuente": "Decreto C.E. N° 413/2000 – Reglamento de Sumarios para el Personal Docente",
-    "documento": "Decreto C.E. N° 413/2000",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "07 de Abril de 2000",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "CAPITULO XIX",
-    "nivel": "General",
-    "tipo": "anexo",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "anexo",
-      "artículo",
-      "deróguese",
-      "cualquier",
-      "norma",
-      "oponga",
-      "régimen",
-      "estatuido",
-      "presente"
-    ],
-    "capitulo": "CAPITULO XIX",
-    "estado_documental": "texto aportado; vigencia actual no verificada",
-    "norma_incorporacion": "Decreto E. N° 809/2002",
-    "publicacion_incorporacion": "B.O. 25/10/2002",
-    "articulo_norma_incorporacion": 2
+    "estado_documental": "Identidad y numeración cotejadas contra fuente oficial del Decreto 413/2000; cotejo textual individual y vigencia actual requieren revisión final.",
+    "id": "DEC413-ANEXO-ART-082",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": 82,
+    "estado_vigencia": "Texto del Reglamento cotejado con la fuente oficial originaria; vigencia individual posterior pendiente de verificación.",
+    "referencias_normativas_cruzadas": []
   },
   {
     "articulo": "Firmantes",
@@ -2800,30 +3362,14 @@
       "Decreto 413",
       "firmantes",
       "decreto"
-    ]
-  },
-  {
-    "articulo": "Nota documental posterior",
-    "titulo_articulo": "Decreto E. N° 541 – Derogado; referencia al Decreto ECyT N° 756/2013",
-    "contenido": "Decreto E. N° 541 -Derogado-\nDcto. ECyT. N° 756 – 28-05-2013 – Educación, Ciencia y Tecnología – Derógase en todas sus partes el Dcto. E. No 541/02. Consolídase lo prescripto por el Art. 170o de la Ley 3122, Estatuto del Docente Provincial y aplícase subsidiariamente en lo referido a los Arts. 9° y 70°\nJunta de Clasificación y Tribunales de Disciplina, por el Dcto. Reglamentario No 939/72 de la Ley 14.473 y modificaciones introducidas por la\nLey 19.464, hasta tanto se dicte en la Provincia de Catamarca, el respectivo Reglamento que ejecute y permita la mejor aplicación de la Ley\n3122. La Dción. de Despacho de este Ministerio deberá remitir, con nota de estilo, copia del presente Decreto para conocimiento de las\norganizaciones gremiales UDA, ATECa, SUTECa y SADOP.__",
-    "fuente": "Nota final del documento aportado; no constituye artículo del Decreto 413/2000",
-    "documento": "Decreto ECyT N° 756/2013",
-    "titulo_documento": "Reglamento de Sumarios para el Personal Docente",
-    "fecha": "28 de Mayo de 2013",
-    "publicacion": null,
-    "dominio": "sumarios",
-    "seccion": "Nota documental posterior",
-    "nivel": "General",
-    "tipo": "referencia",
-    "keywords": [
-      "sumarios",
-      "docentes",
-      "Catamarca",
-      "Decreto 413",
-      "decreto",
-      "derogado",
-      "referencia"
     ],
-    "estado_documental": "referencia parcial, no texto íntegro de la norma"
+    "id": "DEC413-FIRMANTES",
+    "norma_origen": "Decreto C.E. 413/2000",
+    "jurisdiccion": "Provincial — Catamarca",
+    "fuente_oficial": "https://transparencia.catamarca.edu.ar/edudata/normativa/9/descargar",
+    "fecha_cotejo": "2026-11-29",
+    "numero_articulo": null,
+    "estado_vigencia": "Texto cotejado con fuente oficial del Decreto 413/2000; vigencia individual no certificada en esta actualización documental.",
+    "referencias_normativas_cruzadas": []
   }
 ]
