@@ -258,7 +258,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Artículo derogado a partir del ejercicio fiscal 2026 por Ley 27.798, art. 30 inc. a). El texto histórico se conserva únicamente en texto_historico; no citar como vigente.",
+    "estado_vigencia": "Derogado a partir del ejercicio fiscal 2026 por Ley 27.798, art. 30 inc. a). El texto anterior está en archivo histórico independiente y no es vigente.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -272,9 +272,10 @@
       "norma": "Ley 27.798, art. 30 inc. a), B.O. 02/01/2026",
       "resumen_no_literal": "Derogado a partir del ejercicio fiscal 2026. No aplicar el porcentaje del texto histórico como obligación vigente de este artículo.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "tipo_modificacion": "derogacion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce la nota oficial de derogación. No presentar el contenido de texto_historico como vigente ni aplicar el porcentaje allí reproducido.",
+    "instruccion_chatbot": "El contenido operativo informa la derogación. No atribuir vigencia a versiones anteriores del artículo.",
     "titulo_articulo": "Artículo 9"
   },
   {
@@ -477,7 +478,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 2. El texto original se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación sustitucion atribuida a Ley 27.045, art. 2, B.O. 07/01/2015.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -487,13 +488,16 @@
       "Capítulo I – DISPOSICIONES GENERALES"
     ],
     "actualizacion": {
-      "estado": "sustituido",
+      "estado": "vigente",
       "norma": "Ley 27.045, art. 2, B.O. 07/01/2015",
       "resumen_no_literal": "La escolaridad obligatoria comienza a los cuatro años y se extiende hasta finalizar la secundaria.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "sustitucion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: sustitucion; norma modificatoria: Ley 27.045, art. 2, B.O. 07/01/2015. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 16"
   },
   {
@@ -546,7 +550,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 3. El texto original se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación sustitucion atribuida a Ley 27.045, art. 3, B.O. 07/01/2015.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -556,13 +560,16 @@
       "Capítulo II – EDUCACIÓN INICIAL"
     ],
     "actualizacion": {
-      "estado": "sustituido",
+      "estado": "vigente",
       "norma": "Ley 27.045, art. 3, B.O. 07/01/2015",
       "resumen_no_literal": "La educación inicial comprende desde 45 días hasta cinco años inclusive; los dos últimos años son obligatorios.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "sustitucion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: sustitucion; norma modificatoria: Ley 27.045, art. 3, B.O. 07/01/2015. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 18"
   },
   {
@@ -584,7 +591,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.045, art. 4. El texto original se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación sustitucion atribuida a Ley 27.045, art. 4, B.O. 07/01/2015.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -594,13 +601,16 @@
       "Capítulo II – EDUCACIÓN INICIAL"
     ],
     "actualizacion": {
-      "estado": "sustituido",
+      "estado": "vigente",
       "norma": "Ley 27.045, art. 4, B.O. 07/01/2015",
       "resumen_no_literal": "Universalización de los servicios para niños de tres años, con prioridad para sectores menos favorecidos.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "sustitucion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado. No citar texto_historico como vigente.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: sustitucion; norma modificatoria: Ley 27.045, art. 4, B.O. 07/01/2015. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 19"
   },
   {
@@ -2779,7 +2789,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado con el inciso g) incorporado por Ley 27.621, art. 25. El texto anterior se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación incorporacion atribuida a Ley 27.621, art. 25, B.O. 03/06/2021.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -2789,13 +2799,16 @@
       "Capítulo II – DISPOSICIONES ESPECÍFICAS"
     ],
     "actualizacion": {
-      "estado": "ampliado",
+      "estado": "vigente",
       "norma": "Ley 27.621, art. 25, B.O. 03/06/2021",
       "resumen_no_literal": "Se agrega inciso g) sobre conciencia ambiental, biodiversidad, recursos naturales, conservación y prevención de daños.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "incorporacion"
     },
-    "instruccion_chatbot": "El campo contenido incluye el inciso g) vigente y su nota oficial de incorporación. No omitir este inciso al reproducir el artículo.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: incorporacion; norma modificatoria: Ley 27.621, art. 25, B.O. 03/06/2021. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 92"
   },
   {
@@ -3289,7 +3302,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Ley 27.550, art. 1. El texto original se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación sustitucion atribuida a Ley 27.550, art. 1, B.O. 30/06/2020.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -3298,13 +3311,16 @@
       "Título VIII – EDUCACION A DISTANCIA"
     ],
     "actualizacion": {
-      "estado": "sustituido",
+      "estado": "vigente",
       "norma": "Ley 27.550, art. 1, B.O. 30/06/2020",
       "resumen_no_literal": "Mantiene el régimen general de educación a distancia y la excepción rural; admite excepcionalmente educación obligatoria a distancia para menores de 18 años cuando la presencialidad sea inviable por epidemia, pandemia, catástrofe o fuerza mayor, previa declaración fundada y con medidas pedagógicas, tecnológicas y laborales.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "sustitucion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado y todas las condiciones de la excepción. No citar texto_historico como vigente ni omitir condiciones.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: sustitucion; norma modificatoria: Ley 27.550, art. 1, B.O. 30/06/2020. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 109"
   },
   {
@@ -4310,7 +4326,7 @@
     "dominio": "educacion_nacional",
     "nivel": "Todos los niveles y modalidades",
     "jurisdiccion": "Nacional",
-    "estado_vigencia": "Texto oficial actualizado conforme a la sustitución dispuesta por Decreto 366/2025, art. 36. El texto original se conserva en texto_historico.",
+    "estado_vigencia": "Texto vigente según la publicación oficial actualizada; modificación sustitucion atribuida a Decreto 366/2025, art. 36, B.O. 29/05/2025.",
     "url_texto_actualizado": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
     "keywords": [
       "Ley 26.206",
@@ -4319,13 +4335,16 @@
       "Título XII – DISPOSICIONES TRANSITORIAS Y COMPLEMENTARIAS"
     ],
     "actualizacion": {
-      "estado": "sustituido",
+      "estado": "vigente",
       "norma": "Decreto 366/2025, art. 36, B.O. 29/05/2025",
       "resumen_no_literal": "El texto oficial actualizado circunscribe la garantía de acceso y permanencia de migrantes sin DNI a los niveles inicial, primario y secundario. Verificar aplicación y otras normas pertinentes.",
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
-      "fecha_consulta": "2026-11-29"
+      "fecha_consulta": "2026-11-29",
+      "estado_contenido": "texto_oficial_actualizado",
+      "estado_vigencia": "vigente",
+      "tipo_modificacion": "sustitucion"
     },
-    "instruccion_chatbot": "El campo contenido reproduce el texto oficial actualizado conforme al Decreto 366/2025. No citar texto_historico como vigente.",
+    "instruccion_chatbot": "Usar el contenido como texto normativo vigente actualizado. Tipo de modificación: sustitucion; norma modificatoria: Decreto 366/2025, art. 36, B.O. 29/05/2025. El texto histórico se conserva fuera de esta fuente operativa.",
     "titulo_articulo": "Artículo 143"
   },
   {
