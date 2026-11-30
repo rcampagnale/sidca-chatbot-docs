@@ -9,11 +9,11 @@
     "subseccion": "",
     "contenido": "ARTICULO 38.- Será Organismo del Gobierno Escolar la Dirección General de la Enseñanza Privada para todo nivel pre-primario y primario que dependerá del Consejo General de Educación de la Provincia.",
     "fuente": "Ley 4357 (Decreto 1612), texto de sustitución reproducido en el Digesto Normativo de Catamarca",
-    "documento": "Decreto-Ley 3387",
+    "documento": "Decreto-Ley 3387/1978",
     "titulo_documento": "Ley de Enseñanza Privada",
-    "norma_original": "Decreto-Ley 3387",
+    "norma_original": "Decreto-Ley 3387/1978",
     "jurisdiccion": "Catamarca",
-    "dominio": "educacion_provincial",
+    "dominio": "educacion_privada",
     "estado_vigencia": "Texto actualizado según Ley 4357 y compilación oficial del Digesto; vigencia posterior no verificada.",
     "actualizacion": {
       "estado": "modificado",
@@ -35,7 +35,8 @@
       "Artículo 38",
       "texto sustituido"
     ],
-    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario."
+    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario.",
+    "denominacion_oficial": "Decreto-Ley Nº 3387 — Ley de Enseñanza Privada"
   },
   {
     "id": "LEY3387-ART-039",
@@ -47,11 +48,11 @@
     "subseccion": "",
     "contenido": "ARTICULO 39.- Será Organismo del Gobierno Escolar la Dirección General de Enseñanza Privada para todo nivel medio y superior que dependerá de la Subsecretaría de Educación y Cultura.",
     "fuente": "Ley 4357 (Decreto 1612), texto de sustitución reproducido en el Digesto Normativo de Catamarca",
-    "documento": "Decreto-Ley 3387",
+    "documento": "Decreto-Ley 3387/1978",
     "titulo_documento": "Ley de Enseñanza Privada",
-    "norma_original": "Decreto-Ley 3387",
+    "norma_original": "Decreto-Ley 3387/1978",
     "jurisdiccion": "Catamarca",
-    "dominio": "educacion_provincial",
+    "dominio": "educacion_privada",
     "estado_vigencia": "Texto actualizado según Ley 4357 y compilación oficial del Digesto; vigencia posterior no verificada.",
     "actualizacion": {
       "estado": "modificado",
@@ -73,7 +74,8 @@
       "Artículo 39",
       "texto sustituido"
     ],
-    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario."
+    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario.",
+    "denominacion_oficial": "Decreto-Ley Nº 3387 — Ley de Enseñanza Privada"
   },
   {
     "id": "LEY3387-ART-040",
@@ -85,11 +87,11 @@
     "subseccion": "",
     "contenido": "ARTICULO 40.- Los funcionarios con el cargo de Director de Enseñanza Privada para el nivel pre-primario, primario y para el nivel medio y superior respectivamente serán designados por el Poder Ejecutivo y para su designación se requiere:\na) Para el nivel Pre-primario-Primario: ser ciudadano argentino, nativo o naturalizado con 10 años de ciudadanía, poseer el título de Maestro Normal Nacional o de Profesora para la Enseñanza Primaria. Haber acreditado o poseer actualmente una antigüedad de 5 años en la docencia, 10 años de residencia en la Provincia.\nb) Para nivel Medio y Superior: ser ciudadano argentino, nativo o naturalizado con 10 años de ciudadanía, poseer título de nivel Terciario, haber acreditado o poseer actualmente una antigüedad de 10 años de residencia en la Provincia.",
     "fuente": "Ley 4357 (Decreto 1612), texto de sustitución reproducido en el Digesto Normativo de Catamarca",
-    "documento": "Decreto-Ley 3387",
+    "documento": "Decreto-Ley 3387/1978",
     "titulo_documento": "Ley de Enseñanza Privada",
-    "norma_original": "Decreto-Ley 3387",
+    "norma_original": "Decreto-Ley 3387/1978",
     "jurisdiccion": "Catamarca",
-    "dominio": "educacion_provincial",
+    "dominio": "educacion_privada",
     "estado_vigencia": "Texto actualizado según Ley 4357 y compilación oficial del Digesto; vigencia posterior no verificada.",
     "actualizacion": {
       "estado": "modificado",
@@ -111,12 +113,13 @@
       "Artículo 40",
       "texto sustituido"
     ],
-    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario."
+    "instruccion_chatbot": "Usar únicamente como texto de los artículos 38–40 según la Ley 4357. Indicar que la verificación de vigencia posterior está pendiente y no confundir con el texto originario.",
+    "denominacion_oficial": "Decreto-Ley Nº 3387 — Ley de Enseñanza Privada"
   },
   {
     "id": "LEY3387-CONTROL",
     "tipo": "control_documental",
-    "documento": "Decreto-Ley 3387",
+    "documento": "Decreto-Ley 3387/1978",
     "titulo_documento": "Ley de Enseñanza Privada",
     "fuente": "2- Decreto-Ley Nº 3387 LEY DE EDUCACION  PRIVADA.docx",
     "contenido": "Control de alcance: corpus parcial del Decreto-Ley 3387. El contenido operativo incluye únicamente los textos documentados de los artículos 38, 39 y 40 conforme a la Ley 4357 y la compilación oficial del Digesto. El artículo 32 está truncado en la copia local; el artículo 75 figura truncado en la copia oficial consultada. Los restantes artículos no se incorporan al contenido operativo hasta cotejo íntegro de su redacción aplicable. Los instrumentos 448/2009 y 871/2007 se separan y no forman parte de esta fuente.",
@@ -318,6 +321,10 @@
       38,
       39,
       40
-    ]
+    ],
+    "norma_original": "Decreto-Ley 3387/1978",
+    "denominacion_oficial": "Decreto-Ley Nº 3387 — Ley de Enseñanza Privada",
+    "dominio": "educacion_privada",
+    "jurisdiccion": "Catamarca"
   }
 ]
